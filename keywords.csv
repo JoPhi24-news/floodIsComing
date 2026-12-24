@@ -10,7 +10,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Hochwasser Regen',de,Causes,#9e3215,#d64118,1,0.0324169389205992
 'Hochwasser Verletzte',de,Impacts,#9e3215,#d64118,1,0.0263194573727627
 'Hochwasser Deiche',de,Adaptation,#9e3215,#d64118,1,0.0205014010875239
-'Hochwasser Pegel',de,Hazard,#9e3215,#d64118,1,0.015672705496036273
+'Hochwasser Pegel',de,Hazard,#9e3215,#d64118,1,0.013321814671630771
 'Hochwasser Vermisste',de,Impacts,#9e3215,#d64118,1,0.0128779510047171
 'Hochwasser Schifffahrt',de,Impacts,#9e3215,#d64118,1,0.0098912195117233
 'Hochwasser Evakuierung',de,Mitigation,#9e3215,#d64118,1,0.0027462284829175
