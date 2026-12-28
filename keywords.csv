@@ -12,8 +12,8 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Hochwasser Deiche',de,Adaptation,#9e3215,#d64118,1,0.0205014010875239
 'Hochwasser Pegel',de,Hazard,#9e3215,#d64118,1,0.0133218146716307
 'Hochwasser Vermisste',de,Impacts,#9e3215,#d64118,1,0.0128779510047171
-'Hochwasser Schifffahrt',de,Impacts,#9e3215,#d64118,1,0.0098912195117233
+'Hochwasser Schifffahrt',de,Impacts,#9e3215,#d64118,1,0.008407536584964806
 'Hochwasser Evakuierung',de,Mitigation,#9e3215,#d64118,1,0.0027462284829175
 'Hochwasser Schutzbauten',de,Adaptation,#9e3215,#d64118,1,0.0003949999767077
 'Hochwasser Gaza',de,Hazard,#9e3215,#d64118,1,0.0003652920144184
-'Hochwasser Sandsäcke',de,Mitigation,#9e3215,#d64118,1,0.000222807553939185
+'Hochwasser Sandsäcke',de,Mitigation,#9e3215,#d64118,1,0.0002228075539391
