@@ -8,12 +8,12 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Hochwasser Feuerwehr',de,Mitigation,#9e3215,#d64118,1,0.0418780469768154
 'Hochwasser Klimawandel',de,Causes,#9e3215,#d64118,1,0.0410457799541827
 'Hochwasser Regen',de,Causes,#9e3215,#d64118,1,0.0324169389205992
-'Hochwasser Verletzte',de,Impacts,#9e3215,#d64118,1,0.022521553766848293
+'Hochwasser Verletzte',de,Impacts,#9e3215,#d64118,1,0.0225215537668482
 'Hochwasser Deiche',de,Adaptation,#9e3215,#d64118,1,0.0205014010875239
 'Hochwasser Pegel',de,Hazard,#9e3215,#d64118,1,0.0133218146716307
 'Hochwasser Vermisste',de,Impacts,#9e3215,#d64118,1,0.0110962733540095
 'Hochwasser Schifffahrt',de,Impacts,#9e3215,#d64118,1,0.0084075365849648
 'Hochwasser Evakuierung',de,Mitigation,#9e3215,#d64118,1,0.0027462284829175
-'Hochwasser Schutzbauten',de,Adaptation,#9e3215,#d64118,1,0.0003949999767077
 'Hochwasser Gaza',de,Hazard,#9e3215,#d64118,1,0.0003652920144184
+'Hochwasser Schutzbauten',de,Adaptation,#9e3215,#d64118,1,0.00033574998020154497
 'Hochwasser Sandsäcke',de,Mitigation,#9e3215,#d64118,1,0.0001893864208482
